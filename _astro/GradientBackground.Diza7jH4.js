@@ -1,0 +1,1 @@
+export{n as Layer,t as default,r as palettes}from"./GradientBackground.BzDrF7BK.js";
