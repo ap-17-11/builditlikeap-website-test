@@ -1,1 +1,0 @@
-import{t as e}from"./react.CV8pkG9t.js";var t=e();function n(e){let[n,r]=(0,t.useState)(!1);return(0,t.useEffect)(()=>{let t=window.matchMedia(e),n=()=>r(t.matches);return n(),t.addEventListener(`change`,n),()=>t.removeEventListener(`change`,n)},[e]),n}export{n as t};
