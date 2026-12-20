@@ -1,1 +1,0 @@
-export{n as Layer,t as default,r as palettes}from"./GradientBackground.BmJdQ1k2.js";
