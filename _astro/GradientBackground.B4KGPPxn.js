@@ -1,14 +1,14 @@
-import{t as e}from"./react.CV8pkG9t.js";import{t}from"./jsx-runtime.DeJmsdMv.js";var n=e(),r=t(),i={orange:{color1:`#ffa826`,color2:`#f54a00`,color3:`#ff7a10`,speed:.7},dark:{color1:`#3a1a08`,color2:`#100d0b`,color3:`#5c2a0e`,speed:.55},black:{color1:`#1c0d05`,color2:`#0a0807`,color3:`#2e1306`,speed:.55}},a=`attribute vec2 p; varying vec2 v; void main() { v = p * 0.5 + 0.5; gl_Position = vec4(p, 0.0, 1.0); }`,o=`precision highp float;
+import{t as e}from"./react.CV8pkG9t.js";import{t}from"./jsx-runtime.DeJmsdMv.js";var n=e(),r=t(),i={orange:{color1:`#ffb52e`,color2:`#ee3a00`,color3:`#ff7a10`,speed:1.8},dark:{color1:`#4a2008`,color2:`#0d0a09`,color3:`#7a3712`,speed:1.6},black:{color1:`#2a1206`,color2:`#080605`,color3:`#451c08`,speed:1.6}},a=`attribute vec2 p; varying vec2 v; void main() { v = p * 0.5 + 0.5; gl_Position = vec4(p, 0.0, 1.0); }`,o=`precision highp float;
 varying vec2 v; uniform float t; uniform vec3 c1, c2, c3;
 void main() {
-  vec2 q = v + 0.07 * vec2(sin(v.y * 4.0 + t * 0.9) + sin(v.y * 2.3 - t * 0.6), cos(v.x * 3.6 - t * 0.8) + cos(v.x * 2.1 + t * 0.5));
+  vec2 q = v + 0.09 * vec2(sin(v.y * 4.0 + t * 0.9) + sin(v.y * 2.3 - t * 0.6), cos(v.x * 3.6 - t * 0.8) + cos(v.x * 2.1 + t * 0.5));
   vec3 sum = vec3(0.0); float total = 0.0;
   for (int i = 0; i < 6; i++) {
     float f = float(i);
-    vec2 home = vec2(mod(f, 2.0) * 0.6 + 0.2, floor(f / 2.0) * 0.38 + 0.12);
-    vec2 at = home + 0.34 * vec2(sin(t * (0.53 + 0.07 * f) + f * 2.4), cos(t * (0.41 + 0.09 * f) + f * 1.7));
+    vec2 home = vec2(mod(f, 2.0) * 0.56 + 0.22, floor(f / 2.0) * 0.32 + 0.18);
+    vec2 at = home + 0.38 * vec2(sin(t * (0.53 + 0.07 * f) + f * 2.4), cos(t * (0.41 + 0.09 * f) + f * 1.7));
     vec2 d = q - at;
-    float w = exp(-dot(d, d) * 6.0) + 0.0005;
+    float w = exp(-dot(d, d) * 8.0) + 0.0005;
     vec3 c = (i == 0 || i == 3) ? c1 : (i == 1 || i == 4) ? c2 : c3;
     sum += c * w; total += w;
   }
